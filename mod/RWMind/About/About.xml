@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>jadetrade.rwmind</packageId>
+  <name>RWMind — AI Colonists</name>
+  <author>jadetrade</author>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>Generative-agent minds for RimWorld colonists (memory -> reflection -> intent -> dialogue), an autonomous director camera, and a chronicler for a 24/7 stream. v0 = scaffold (toolchain verification only; no behavior changes yet).</description>
+</ModMetaData>

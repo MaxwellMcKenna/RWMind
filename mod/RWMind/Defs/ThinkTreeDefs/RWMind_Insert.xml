@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Grafts our LLM-intent JobGiver into the vanilla Humanlike think tree at the official
+       Humanlike_PreMain hook: below survival/mental-breaks/emergency-work, above normal work.
+       The priority position is the structural engine-veto. -->
+  <ThinkTreeDef>
+    <defName>RWMind_LLMIntent_Insert</defName>
+    <insertTag>Humanlike_PreMain</insertTag>
+    <insertPriority>50</insertPriority>
+    <thinkRoot Class="RWMind.JobGiver_LLMIntent" />
+  </ThinkTreeDef>
+
+</Defs>

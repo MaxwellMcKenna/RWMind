@@ -1,0 +1,27 @@
+# Decompiled RimWorld game source — Ludeon Studios' proprietary code. NOT ours, NOT redistributable.
+decompiled/
+
+# Build artifacts
+**/bin/
+**/obj/
+__pycache__/
+*.pyc
+
+# Secrets & local runtime config — the DeepSeek API key is read at runtime from the game's Config
+# folder (RWMind_deepseek_key.txt) and must NEVER be committed.
+.env
+*.env
+**/RWMind_deepseek_key.txt
+*_key.txt
+*.key
+*.pem
+
+# Transient chronicler output (regenerated at runtime; the curated sample is kept in the repo)
+chronicler/chronicle_latest.txt
+chronicler/chronicle_full.txt
+
+# OS
+.DS_Store
+
+# Internal planning/strategy docs — contain private business context, not for public release
+docs/
